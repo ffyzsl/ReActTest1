@@ -1,0 +1,14 @@
+{
+    "ollama": {
+        "use_model": false,
+        "model_name": "llama3.1:8b",
+        "temperature": 1.0,
+        "max_iterations": 20
+    },
+    "bailian": {
+        "use_model": true,
+        "model_name": "qwen-max",
+        "temperature": 1.0,
+        "max_iterations": 20
+    }
+}
